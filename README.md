@@ -4,8 +4,6 @@
 
 ## A living human–AI system for continuity, evidence and pattern recognition
 
-Maeya, like Myoshka, was a name that found me. Both felt right. I see it as a principle and a developing methodology. I believe the relationships we discover already exist; what differs is how we arrive at them, understand them and apply them.
-
 I started using AI to understand recurring patterns in my life, reconstruct timelines and organise evidence. This became [Behavioural Loop Mapping](01-foundations/01-behavioural-loop-mapping.md), a process that helped me recognise autism, ADHD and CPTSD and later extended into other areas of my life.
 
 The problem these areas share is fragmentation. Information, responsibility and support are disconnected across services, organisations and tools. The work examines those relationships and the conditions that allow problems to recur.
@@ -52,13 +50,8 @@ The aim is to understand what works, where it fails and what can be shared or im
 
 ## Attribution and reuse
 
-Please cite the original authors and sources. Existing document-level permissions are unchanged:
+Please cite the original sources. Behavioural Loop Mapping, Continuity Layer and The Ethics of Constraint retain their existing [CC BY-ND 4.0](https://creativecommons.org/licenses/by-nd/4.0/) terms: sharing with attribution, without distributing adaptations under that licence.
 
-- Behavioural Loop Mapping (© Myoshka / 前屋 2024–2025; earlier Markdown © Myoshka / Maeya Systems 2026), The Ethics of Constraint (© Myoshka 2025) and Continuity Layer (© Myoshka / Maeya Systems 2026; authored by Myoshka / Safi): [CC BY-ND 4.0](https://creativecommons.org/licenses/by-nd/4.0/).
-- The Connective Principle (Myoshka, 27 June 2026) and the research register have no separately established reuse licence. Third-party work retains its own terms.
+Other material has no blanket reuse licence. Third-party work retains its own terms.
 
-CC BY-ND permits sharing with attribution subject to its terms, including the restriction on distributing adaptations. Independent research, linking and lawful quotation are welcome. No blanket licence is asserted for the repository.
-
-[Original foundation revisions and source notices](https://github.com/myoshka/maeya-systems/tree/6a69284158da2da6abeaa606a2e76c22368424de/01-foundations) · [Git history](https://github.com/myoshka/maeya-systems/commits/main/)
-
-The Continuity Layer source footer names The Ethics of Constraint; that historical discrepancy remains in the original.
+[Original documents and rights notices](https://github.com/myoshka/maeya-systems/tree/6a69284158da2da6abeaa606a2e76c22368424de/01-foundations) · [Git history](https://github.com/myoshka/maeya-systems/commits/main/)
