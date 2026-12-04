@@ -30,7 +30,9 @@ I started this work because I couldn't afford therapy or access legal support. I
 
 ## Repository structure
 
-### Public research and documentation
+### Public repository — intended layout
+
+Numbering establishes the publication sequence. Planned folders are not yet created; the existing `dataviz/` path is retained until any move is verified. Assets support the content and sit outside the sequence.
 
 [Foundations](01-foundations/) · [DataViz](dataviz/) · [Assets](assets/)
 
@@ -43,14 +45,16 @@ maeya-systems/
 │   ├── 03-maeya-as-continuity-layer.md
 │   ├── 04-the-ethics-of-constraint.md
 │   └── 05-research-references.md
-├── 02-research/                 [planned]
-├── 03-architecture/             [planned]
-├── 04-ethics-governance/        [earlier proposal; review when needed]
-├── dataviz/
+├── 02-research/              [planned]
+├── 03-architecture/          [planned]
+├── 04-ethics-governance/     [planned, subject to distinct material]
+├── 05-dataviz/               [target name; currently dataviz/]
 │   ├── README.md
 │   ├── maeya-dataviz-concept-library.md
 │   ├── maeya-dataviz-concept-library.html
 │   └── maeya_openai_temporal_dataviz.html
+├── 06-system/                [proposed public release area]
+├── 07-applied-and-creative/  [proposed]
 └── assets/
     ├── maeya-behavioural-loop-spiral.png
     └── maeya-github.jpg
@@ -58,21 +62,17 @@ maeya-systems/
 
 ### Publication roadmap
 
-The numbered folders marked as planned recover the earlier public repository proposal from October 2026, alongside the foundations and visualisations now published. They describe intended destinations, not existing directories or a commitment to publish every candidate document.
-
-| Area | Work to prepare or extend |
+| Area | Content and development |
 | --- | --- |
-| [Foundations](01-foundations/) | Existing numbered reading sequence, original source reconciliation and maintained research references. |
-| `02-research/` — planned | Andy Clark's *Extending Minds with Generative AI*: existing comparative work, source links, convergence, divergence and research questions. Further comparative studies, including autistic burnout, only where substantive work exists. Multi-user pilot study proposal for review. |
-| `03-architecture/` — planned | Technical Architecture Whitepaper v2.1; Data Integrity MVP Technical Plan; selected local AI, memory, retrieval, agent execution and verification work suitable for public release. |
-| `04-ethics-governance/` — earlier proposal | Further material on continuity ethics, accessibility, data sovereignty, accountability and AI behaviour. The existing Ethics of Constraint paper stays in Foundations; no duplicate or new directory is needed until distinct material is ready. |
-| [DataViz](dataviz/) | Longitudinal interaction analysis, temporal and graph visualisation, research methods, source provenance and reproducible results. Update historical datasets only after verification. |
-| Applied and creative work — destination to be decided from material | Selected Between the Lines, civic repair, evidence and administrative continuity applications; creative, symbolic and Fieldwork material. Retain source boundaries and review privacy before publication. |
-| Development record — destination to be decided from material | Significant implementation decisions, failures, corrections, tests and upstream contributions. Git preserves revisions; publish substantive technical and research findings rather than duplicate the change history. |
+| [01 Foundations](01-foundations/) | Original methodology, source reconciliation and research references. |
+| 02 Research | Clark's *Extending Minds with Generative AI* comparison; autistic burnout research; multi-user pilot proposal. Link to original papers. |
+| 03 Architecture | Technical Architecture Whitepaper v2.1, Data Integrity MVP Technical Plan, local AI, memory, retrieval and verification architecture. |
+| 04 Ethics and governance | Accessibility, continuity ethics, data sovereignty, accountability and AI behaviour. Extend the existing foundation paper rather than duplicate it. |
+| [05 DataViz](dataviz/) | Longitudinal analysis, timelines, graphs, research methods, provenance and reproducible results. Verify datasets before updating figures. |
+| 06 System | Selected reusable agents, skills, Wiki material, schemas, tools, workflows, patches, documentation and tests; development findings, failures, corrections and upstream contributions. |
+| 07 Applied and creative work | Between the Lines, civic repair, evidence and administrative continuity, artwork, symbolic practice and Fieldwork. |
 
-The next comparative document is the Clark paper. Recover the existing analysis before preparing it for publication. Link it from the central reference register; do not duplicate external publications.
-
-Add directories and files as substantive material is ready. This roadmap is the intended development view; the private technical repository and canonical source archives remain separate.
+The next publication is the existing Clark comparative research, linked from the reference register. Add other material when ready, subject to source, rights and privacy review. Public system releases require separate review; the technical repository remains the authoritative source, not a competing implementation.
 
 ### Technical system — private repository
 
