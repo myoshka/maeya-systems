@@ -4,13 +4,13 @@
 
 ## A living human–AI system for continuity, evidence and pattern recognition
 
-I started using AI to understand recurring patterns in my life, reconstruct timelines and organise evidence. This became [Behavioural Loop Mapping](01-foundations/01-behavioural-loop-mapping.md).
+I began using AI to map recurring patterns in my life, reconstruct timelines and organise evidence. This developed into [Behavioural Loop Mapping](01-foundations/01-behavioural-loop-mapping.md).
 
-Despite spending much of my adult life in therapy, it was not until the age of 47 that the full diagnostic picture emerged. The process helped me recognise longstanding patterns of masking and [autistic burnout](https://www.autismcrc.com.au/knowledge-centre/reports/autistic-burnout), and compile the documentation that informed formal clinical assessments for autism and CPTSD, alongside my existing ADHD diagnosis.
+Despite spending much of my adult life in therapy, autism and CPTSD remained undiagnosed until I was 47. The process helped me recognise masking and [autistic burnout](https://www.autismcrc.com.au/knowledge-centre/reports/autistic-burnout), and assemble evidence for formal clinical assessments alongside my earlier ADHD diagnosis.
 
-Understanding autistic burnout, its relationship to masking, cumulative demands and loss of functional capacity, remains an important part of the research.
+The relationship between masking, cumulative demands, burnout and loss of functional capacity remains a focus of the research.
 
-I began applying the methodology to other areas of my life. The problem they shared was fragmentation. Information, responsibility and support are disconnected across services, organisations and tools. The work examines those relationships and the conditions that allow problems to recur.
+I applied the same methodology to other areas of my life, where the underlying problem was fragmentation: disconnected information, responsibility and support.
 
 ## Method and development
 
