@@ -1,7 +1,7 @@
 # MAEYA 前屋 — Research References & Technical Attribution
 
 **Maintainer:** Myoshka  
-**Register:** v0.3 · 4 December 2026  
+**Register:** v0.4 · 4 December 2026  
 **Reading order:** 05 · [Attribution and reuse](../README.md#attribution-and-reuse)  
 **Companion to:** [Behavioural Loop Mapping — A Reflective Model for Trauma Pattern Recognition and Self-Directed Healing](./01-behavioural-loop-mapping.md)
 
@@ -52,7 +52,7 @@ Reflective and expressive practices are not validated treatment protocols. AI-as
 
 ## 2. Memory, trauma and cognitive accessibility
 
-Further reading for theoretical comparison; direct influence or implementation has not been established.
+Theoretical comparisons and research relevant to assessment preparation. Direct influence is not assumed.
 
 | ID | Publication | Relevance |
 | --- | --- | --- |
@@ -62,6 +62,8 @@ Further reading for theoretical comparison; direct influence or implementation h
 | P13 | Kube, T., Berg, M., Kleim, B., & Herzog, P. (2020). [Rethinking post-traumatic stress disorder — A predictive processing perspective](https://doi.org/10.1016/j.neubiorev.2020.04.014). *Neuroscience & Biobehavioral Reviews*, 113, 448–460. | Expectations, trauma and recurrent perception or response; theoretical comparison. |
 | P14 | Linson, A., Parr, T., & Friston, K. J. (2020). [Active inference, stressors, and psychological trauma: A neuroethological model of (mal)adaptive explore-exploit dynamics in ecological context](https://doi.org/10.1016/j.bbr.2019.112421). *Behavioural Brain Research*, 380, 112421. | Formal accounts of adaptive behaviour and stress; no active-inference implementation established. |
 | P15 | Murray, D., Lesser, M., & Lawson, W. (2005). [Attention, monotropism and the diagnostic criteria for autism](https://doi.org/10.1177/1362361305051398). *Autism*, 9, 139–156. | Attention allocation, intense focus and transitions; cognitive accessibility, not diagnosis. |
+| P19 | Autism CRC (2023). [Investigating autistic burnout](https://www.autismcrc.com.au/knowledge-centre/reports/autistic-burnout). Research report. | Exhaustion, withdrawal, executive-function difficulties and reduced functioning; reference identified in autism assessment preparation. |
+| P20 | Raymaker, D. M., et al. (2020). [“Having All of Your Internal Resources Exhausted Beyond Measure and Being Left with No Clean-Up Crew”: Defining Autistic Burnout](https://doi.org/10.1089/aut.2019.0079). *Autism in Adulthood*, 2(2). | Cumulative demands, masking, barriers to support, loss of skills and reduced tolerance to stimulus; related foundational research. |
 
 ## 3. Creative, symbolic and ritual practice
 
@@ -205,6 +207,7 @@ Independent examination of a component does not require endorsement of the entir
 | Narrative and symbolic practice | Can user-authored meaning and temporal context be preserved without imposing interpretive categories? | P02, P09, P16–P18 |
 | Extended cognition | When does sustained AI-assisted work support continuity, and when does dependence increase the cost of failure? | C01–C05 |
 | Cognitive accessibility | Which forms of assistance reduce repeated work, task-switching and correction burden, and under what conditions? | P15, C04, C06–C07 |
+| Autistic burnout | How do masking, cumulative demands and administrative burden relate to changes in functional capacity and support needs? | P19–P20, A05 |
 | Longitudinal human–AI behaviour | Can observable response, correction, tool and outcome sequences be measured without inferring hidden platform mechanisms? | C08, T06–T08 |
 | Engineering reliability | Can retrieval, task continuation, knowledge updates and recovery be independently verified across sessions and failures? | T03–T09, I01–I02 |
 | Graph-based continuity | Can candidate relationships be retrieved and visually examined with traceable source links? | T09, I11–I15, A07, A11 |
