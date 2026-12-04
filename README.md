@@ -117,7 +117,7 @@ The technical repository's `AGENTS.md`, `SCHEMA.md` and `RUNTIME_BOUNDARY.md` de
 
 Technical changes should identify the exact problem, preserve source boundaries, use small reversible patches, add or update relevant tests, and report what has actually been verified. Access to the private repository is separate from public research contributions.
 
-## Foundations — reading order
+## Foundations
 
 1. [Behavioural Loop Mapping](01-foundations/01-behavioural-loop-mapping.md) — original five-phase reflective model.
 2. [The Connective Principle](01-foundations/02-the-connective-principle.md) — connecting existing resources and systems.
