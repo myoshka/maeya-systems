@@ -45,6 +45,9 @@ maeya-systems/
 │   ├── 03-maeya-as-continuity-layer.md
 │   ├── 04-the-ethics-of-constraint.md
 │   └── 05-research-references.md
+├── 02-research/                 [planned]
+├── 03-architecture/             [planned]
+├── 04-ethics-governance/        [earlier proposal; review when needed]
 ├── dataviz/
 │   ├── README.md
 │   ├── maeya-dataviz-concept-library.md
@@ -55,7 +58,23 @@ maeya-systems/
     └── maeya-github.jpg
 ```
 
-**Proposed research development:** A separate `02-research/` directory for substantive comparative work, beginning with the comparison with Andy Clark's *Extending Minds with Generative AI*. This is planned, not yet published. The reference register remains the central bibliography.
+### Publication roadmap
+
+The numbered folders marked as planned recover the earlier public repository proposal from October 2026, alongside the foundations and visualisations now published. They describe intended destinations, not existing directories or a commitment to publish every candidate document.
+
+| Area | Work to prepare or extend |
+| --- | --- |
+| [Foundations](01-foundations/) | Existing numbered reading sequence, original source reconciliation and maintained research references. |
+| `02-research/` — planned | Andy Clark's *Extending Minds with Generative AI*: existing comparative work, source links, convergence, divergence and research questions. Further comparative studies, including autistic burnout, only where substantive work exists. Multi-user pilot study proposal for review. |
+| `03-architecture/` — planned | Technical Architecture Whitepaper v2.1; Data Integrity MVP Technical Plan; selected local AI, memory, retrieval, agent execution and verification work suitable for public release. |
+| `04-ethics-governance/` — earlier proposal | Further material on continuity ethics, accessibility, data sovereignty, accountability and AI behaviour. The existing Ethics of Constraint paper stays in Foundations; no duplicate or new directory is needed until distinct material is ready. |
+| [DataViz](dataviz/) | Longitudinal interaction analysis, temporal and graph visualisation, research methods, source provenance and reproducible results. Update historical datasets only after verification. |
+| Applied and creative work — destination to be decided from material | Selected Between the Lines, civic repair, evidence and administrative continuity applications; creative, symbolic and Fieldwork material. Retain source boundaries and review privacy before publication. |
+| Development record — destination to be decided from material | Significant implementation decisions, failures, corrections, tests and upstream contributions. Git preserves revisions; publish substantive technical and research findings rather than duplicate the change history. |
+
+The next comparative document is the Clark paper. Recover the existing analysis before preparing it for publication. Link it from the central reference register; do not duplicate external publications.
+
+Add directories and files as substantive material is ready. This roadmap is the intended development view; the private technical repository and canonical source archives remain separate.
 
 ### Technical system — private repository
 
