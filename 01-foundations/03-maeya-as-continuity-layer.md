@@ -1,9 +1,10 @@
-# The System is not the institution
+# MAEYA 前屋 — The System is not the institution
 
-## Maeya 前屋 as a Continuity Layer, a Method of Seeing and Root-Cause Repair
+*Maeya 前屋 as a Continuity Layer, a Method of Seeing and Root-Cause Repair*
 
 **Author:** Myoshka / Safi  
-**Date:** 10 July 2026
+**Date:** 10 July 2026  
+**Reading order:** 03 · [CC BY-ND 4.0](https://creativecommons.org/licenses/by-nd/4.0/) · [Attribution and reuse](../README.md#attribution-and-reuse)
 
 ## 1. Abstract
 
@@ -437,6 +438,7 @@ The core line remains:
 
 > Maeya exists because what was unseen was never unwitnessed.
 
+
 ---
 
-MAEYA前屋 —THE ETHICS OF CONSTRAINT | © MYOSHKA / MAEYA SYSTEMS 2026. ALL RIGHTS RESERVED. NOT FOR DERIVATIVE USE. SHARED UNDER CREATIVE COMMONS BY-ND 4.0
+[Foundations reading order](../README.md#foundations--reading-order) · [Previous](02-the-connective-principle.md) · [Next](04-the-ethics-of-constraint.md)

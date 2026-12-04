@@ -38,77 +38,49 @@ Doing this has changed how I see AI. I used to focus on what work it might repla
 
 ## What this repository is
 
-`maeya-system` is the reusable technical layer of Maeya.
+`maeya-systems` is the public research and documentation repository for Maeya 前屋. It brings together the foundations, research, visual studies and development record so that the relationships between them can be examined.
 
-It contains material that can be inspected, tested, changed and rolled back independently:
+The reusable technical implementation is maintained separately in a private repository. Original personal and evidential source archives remain separate from public materials.
 
-- agent definitions;
-- skills;
-- schemas;
-- workflow logic;
-- tools;
-- tests;
-- archive-analysis tooling;
-- technical documentation;
-- operational workflows.
+## Foundations — reading order
 
-The private longitudinal source record — case evidence, personal material, canonical archives — lives separately in `maeya-second-brain`. That separation matters.
+The papers are ordered by conceptual progression, not publication date.
 
-```text
-Sources   = what came in
-Artefacts = what Maeya produced from it
-System    = reusable technical infrastructure
-```
+1. [Behavioural Loop Mapping](01-foundations/01-behavioural-loop-mapping.md) — The original five-phase reflective model.
+2. [The Connective Principle](01-foundations/02-the-connective-principle.md) — The connective principle across domains and scales.
+3. [Maeya as a Continuity Layer](01-foundations/03-maeya-as-continuity-layer.md) — The method of seeing, continuity and root-cause repair.
+4. [The Ethics of Constraint](01-foundations/04-the-ethics-of-constraint.md) — Continuity ethics, dependency and accountability.
+5. [Research References & Technical Attribution](01-foundations/05-research-references.md) — Related literature, original work and technical attribution.
 
-## Repository structure
+## Data visualisation and longitudinal research
 
-```text
-maeya-system/
-├── Agents/           — agent definitions and profiles
-├── Artefacts/        — what Maeya produced from sources
-├── Operations/       — operational workflows
-├── Shared/           — shared config and resources
-├── Wiki/             — documentation
-├── document-system/  — document production tools
-├── documentation/    — technical docs
-├── openai-archive-tools/ — archive analysis
-├── patches/          — patches and migrations
-├── schemas/          — data schemas
-├── scripts/          — executable scripts
-├── skills/           — reusable agent capabilities
-├── tests/            — verification and regression tests
-├── tools/            — technical tooling
-├── AGENTS.md         — machine/project instruction contract
-├── SCHEMA.md         — repository schema
-└── RUNTIME_BOUNDARY.md — technical/private boundary
-```
+[DataViz research](dataviz/README.md) · [Concept Library](dataviz/maeya-dataviz-concept-library.md) · [OpenAI longitudinal timeline](dataviz/maeya_openai_temporal_dataviz.html)
 
-## For engineers
-
-Start here:
-
-- [`AGENTS.md`](AGENTS.md) — machine/project instruction contract
-- [`SCHEMA.md`](SCHEMA.md) — repository schema
-- [`RUNTIME_BOUNDARY.md`](RUNTIME_BOUNDARY.md) — technical/private boundary
-- [`skills/`](skills/) — reusable agent capabilities
-- [`tests/`](tests/) — verification and regression tests
-
-When proposing a change, prefer a small, reversible patch with an explicit test over a broad architectural rewrite.
+These are research and design studies. Historical measurements, candidate relationships and illustrative elements are distinguished in their accompanying documentation.
 
 ## For contributors
 
-Contributions that improve inspectability, reliability, provenance, testing, accessibility, and reproducibility are particularly useful.
+The purpose of this repository is connection: to bring existing knowledge, research, creative work and technical development into relation without collapsing their differences or claiming ownership of other people's work.
 
-Before opening a pull request:
+Independent examination, corrections, references and specific contributions are welcome. [GitHub Issues](https://github.com/myoshka/maeya-systems/issues) provides a place to identify a question or proposed improvement. Please preserve source links, distinguish evidence from interpretation, and avoid posting private source material.
 
-1. read `AGENTS.md`, `SCHEMA.md`, and `RUNTIME_BOUNDARY.md`;
-2. identify the exact problem being changed;
-3. preserve source / artefact / system boundaries;
-4. avoid destructive cleanup where a reversible migration is possible;
-5. add or update tests where behaviour changes;
-6. report what was actually verified.
+## Attribution and reuse
 
-Please avoid introducing clinical, legal, causal, or scientific claims that are not supported by evidence.
+Authorship is recorded for traceability, not as a claim to own the ideas, disciplines, methods or work of others. The [research references](01-foundations/05-research-references.md) connect Maeya's original work with external sources and contributors. Please cite the original authors and publications where their work is used.
+
+Existing document-level licences are retained. The following records preserve the rights notices in the source material, without repeating lengthy notices in each paper.
+
+| Document | Source attribution and reuse |
+| --- | --- |
+| [Behavioural Loop Mapping](01-foundations/01-behavioural-loop-mapping.md) | Original PDF: © Myoshka / 前屋 2024–2025; prior Markdown: © Myoshka / MAEYA 前屋 SYSTEMS 2026. [CC BY-ND 4.0](https://creativecommons.org/licenses/by-nd/4.0/). |
+| [The Connective Principle](01-foundations/02-the-connective-principle.md) | Myoshka, 27 June 2026. No explicit reuse licence identified in the supplied source. |
+| [Maeya as a Continuity Layer](01-foundations/03-maeya-as-continuity-layer.md) | Author credit: Myoshka / Safi. Source footer: © Myoshka / Maeya Systems 2026, [CC BY-ND 4.0](https://creativecommons.org/licenses/by-nd/4.0/). The source footer names The Ethics of Constraint; this discrepancy is retained in the historical revision. |
+| [The Ethics of Constraint](01-foundations/04-the-ethics-of-constraint.md) | © Myoshka 2025. [CC BY-ND 4.0](https://creativecommons.org/licenses/by-nd/4.0/). |
+| [Research references](01-foundations/05-research-references.md) | Bibliographic and attribution register. Third-party material retains its own rights; no blanket reuse licence is asserted. |
+
+CC BY-ND 4.0 permits sharing with attribution, including commercial sharing, subject to its terms; it does not permit distribution of adapted material under that licence. Independent research, discussion, linking and lawful quotation remain welcome. No repository-wide licence is imposed on other documents, artwork, data, third-party works or code.
+
+The original documents and prior repository revisions remain identifiable in [Git history](https://github.com/myoshka/maeya-systems/commits/main/). The numbered filenames and standardised presentation were introduced on 3 December 2026; earlier paths remain available in the [pre-reorganisation revision](https://github.com/myoshka/maeya-systems/tree/6a69284158da2da6abeaa606a2e76c22368424de/01-foundations).
 
 ---
 

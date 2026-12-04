@@ -1,6 +1,8 @@
-# MAEYA — THE CONNECTIVE PRINCIPLE
+# MAEYA 前屋 — The Connective Principle
 
-**27/06/2026**
+**Author:** Myoshka  
+**Date:** 27 June 2026  
+**Reading order:** 02 · [Attribution and reuse](../README.md#attribution-and-reuse)
 
 The defining property of Maeya is not that it replaces new systems. It is that it reconnects existing ones. Across every domain examined—clinical, legal, environmental, creative, technological and civic—the same function repeatedly appears: Connection.
 
@@ -220,3 +222,7 @@ It reveals and restores systems that already exist.
 
 The function of Maeya is not an invention. Its primary function is connection.  
 To map. To connect. To restore a state of flow.
+
+---
+
+[Foundations reading order](../README.md#foundations--reading-order) · [Previous](01-behavioural-loop-mapping.md) · [Next](03-maeya-as-continuity-layer.md)

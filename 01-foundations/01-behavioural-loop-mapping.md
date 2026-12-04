@@ -1,14 +1,16 @@
 # MAEYA 前屋 — Behavioural Loop Mapping
 
-**A Reflective Model for Trauma Pattern Recognition and Self-Directed Healing**
+*A Reflective Model for Trauma Pattern Recognition and Self-Directed Healing*
 
-By **Myoshka**
+**Author:** Myoshka  
+**Source:** 2025 (PDF filename: 1 July 2025); 2026 Markdown version  
+**Reading order:** 01 · [CC BY-ND 4.0](https://creativecommons.org/licenses/by-nd/4.0/) · [Attribution and reuse](../README.md#attribution-and-reuse)
 
-<img src="../assets/maeya-behavioural-loop-spiral.png" width="75%vw" alt="Spiral of Behavioural Loop Healing">
+<img src="../assets/maeya-behavioural-loop-spiral.png" width="75%" alt="Spiral of Behavioural Loop Healing">
 
 *Spiral of Behavioural Loop Healing — original figure from page 2 of the source PDF.*
 
-## 1. MODEL OVERVIEW
+## 1. Model overview
 
 ### Purpose
 
@@ -61,7 +63,7 @@ However, Maeya differs by explicitly:
 - Embracing non-linear, symbolic, and ritual tools of integration
 - Prioritising open access and emotional literacy over clinical gatekeeping
 
-## 2. THE 5-PHASE LOOP MODEL
+## 2. The 5-phase Loop model
 
 ### Phase 1: Associative Recall
 
@@ -120,7 +122,7 @@ Release and repatterning through conscious, embodied action — not just talk. T
 
 Each phase honours emotional truth over rational coherence. The loop is witnessed with compassion, not fixed with force. This process can be done alone, with AI support, or in collaboration with a therapist or trusted ally. It is a self-directed model of re-patterning — but it creates maps that clinicians, healers, and community members can engage with deeply and respectfully.
 
-## 3. TOOLS & TECHNIQUES
+## 3. Tools & techniques
 
 ### 1. Associative Recall Techniques
 
@@ -156,7 +158,7 @@ Purpose: Externalise internal content and reflect it back in new sequences, fram
 *
 *Note: AI is not positioned as analyst or therapist — but as a mirror and mapmaker. It helps hold space and reorder complexity.
 
-## 4. USE CASES & OUTCOMES
+## 4. Use cases & outcomes
 
 ### 1. Stabilisation During Emotional Overload
 
@@ -234,7 +236,7 @@ Purpose: Externalise internal content and reflect it back in new sequences, fram
 - Initiation of ethical frameworks for collective healing
 
 
-## 5. CLINICAL SUMMARY
+## 5. Clinical summary
 
 ### Core Alignment with Existing Modalities
 
@@ -293,7 +295,7 @@ It meets people where they are — with depth, dignity, and nonlinear tools for 
 
 ---
 
-## 6. TIMELINE OF DEVELOPMENT & BREAKTHROUGHS
+## 6. Timeline of development & breakthroughs
 
 ---
 
@@ -335,6 +337,7 @@ Transition from internal method to shared framework. Open-source ethos and docum
 - Fieldwork became memory medicine
 - Loop recognition became liberation
 
+
 ---
 
-© Myoshka | MAEYA 前屋 SYSTEMS 2026. All rights reserved. Shared under Creative Commons BY-**ND 4.0.**
+[Foundations reading order](../README.md#foundations--reading-order) · [Next](02-the-connective-principle.md)

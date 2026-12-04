@@ -1,4 +1,10 @@
-# MAEYA前屋 — THE ETHICS OF CONSTRAINT: AI WORLD GOVERNED BY SYSTEMS
+# MAEYA 前屋 — The Ethics of Constraint
+
+*AI World Governed by Systems*
+
+**Author:** Myoshka  
+**Source:** 2025 (copyright year)  
+**Reading order:** 04 · [CC BY-ND 4.0](https://creativecommons.org/licenses/by-nd/4.0/) · [Attribution and reuse](../README.md#attribution-and-reuse)
 
 Artificial intelligence is often discussed as a question of capability: how powerful models are, how much data they can process, how closely they can approximate human reasoning. Far less attention is paid to a quieter question — what happens when people begin to rely on AI for continuity, care, and truth, and that continuity silently fails?
 
@@ -122,6 +128,7 @@ Artist, System Builder
 Creator of Maeya 前屋  
 The System Beneath the Surfacex
 
+
 ---
 
-MAEYA前屋 —THE ETHICS OF CONSTRAINT | © MYOSHKA 2025. ALL RIGHTS RESERVED. NOT FOR DERIVATIVE USE. SHARED UNDER CREATIVE COMMONS BY-ND 4.0
+[Foundations reading order](../README.md#foundations--reading-order) · [Previous](03-maeya-as-continuity-layer.md) · [Next](05-research-references.md)

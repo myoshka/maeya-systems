@@ -1,9 +1,11 @@
 # MAEYA 前屋 — Research References & Technical Attribution
 
-**Companion to:** [Behavioural Loop Mapping — A Reflective Model for Trauma Pattern Recognition and Self-Directed Healing](./maeya-behavavioural-mapping-01-jul2026.md)  
 **Maeya creator:** Myoshka  
-**Register:** v0.1 · December 2026  
-**Status:** Working bibliography and attribution register; open to correction and independent examination.
+**Date:** December 2026  
+**Register:** v0.1  
+**Reading order:** 05 · [Attribution and reuse](../README.md#attribution-and-reuse)  
+**Status:** Working bibliography and attribution register; open to correction and independent examination.  
+**Companion to:** [Behavioural Loop Mapping — A Reflective Model for Trauma Pattern Recognition and Self-Directed Healing](./01-behavioural-loop-mapping.md)
 
 ## Purpose
 
@@ -11,7 +13,7 @@ Maeya developed through lived experience, creative and symbolic practice, longit
 
 The relationships below distinguish independently developed work, conceptual parallels, later comparative research and technical adoption. A parallel does not establish intellectual derivation, therapeutic equivalence, clinical efficacy or validation of Maeya. The dates of external publications are not the dates on which they entered the Maeya research or implementation.
 
-[Return to the foundation paper](./maeya-behavavioural-mapping-01-jul2026.md) · [Longitudinal research and data visualisation](../dataviz/README.md) · [Public repository](https://github.com/myoshka/maeya-systems)
+[Return to the foundation paper](./01-behavioural-loop-mapping.md) · [Longitudinal research and data visualisation](../dataviz/README.md) · [Public repository](https://github.com/myoshka/maeya-systems)
 
 ## Contents
 
@@ -168,7 +170,7 @@ The following inventory is based on selected versioned Maeya configuration and d
 | I04 | [NVIDIA Model Optimizer](https://github.com/NVIDIA/Model-Optimizer) — NVIDIA. | **UPSTREAM ATTRIBUTION.** Used by NVIDIA to produce M02 according to its model card; independent direct use of Model Optimizer by Maeya is not established. |
 | I05 | [Obsidian](https://obsidian.md/) — Obsidian. | **DOCUMENTED ARCHITECTURAL ROLE.** Durable human-readable knowledge and continuity. Current mounts and synchronisation are outside this register's verification scope. |
 | I06 | [Notion](https://www.notion.com/) — Notion. | **DOCUMENTED ARCHITECTURAL ROLE.** Operational project and case state. |
-| I07 | [Slack](https://slack.com/) — Slack. | **DOCUMENTED ARCHITECTURAL ROLE.** Human conversational and interface layer. |
+| I07 | [Slack](https://slack.com/) — Slack. | **HISTORICAL.** Former human conversational and interface layer; no longer used, as confirmed by the creator on 3 December 2026. Current replacement interface not established in this register. |
 | I08 | [Git](https://git-scm.com/) and [GitHub](https://github.com/) — Git community and GitHub. | **TECHNICAL ADOPTION — VERIFIED AT REPOSITORY LEVEL.** Version history, source-controlled system material and public documentation. |
 | I09 | [Docker](https://www.docker.com/) — Docker. | **TECHNICAL ADOPTION — DOCUMENTED.** Bounded execution environment; exact live runtime configuration is not established here. |
 | I10 | [SQLite](https://sqlite.org/) — SQLite project. | **TECHNICAL ADOPTION — VERSIONED CODE EVIDENCE.** Archive-reconstruction code imports SQLite; that alone does not establish successful ingestion of the latest export. |
@@ -181,11 +183,11 @@ The following records identify original Maeya research and development. Only alr
 
 | ID | Maeya work | Date / status / relevance |
 | --- | --- | --- |
-| A01 | [Behavioural Loop Mapping](./maeya-behavavioural-mapping-01-jul2026.md) | **MAEYA ORIGINAL.** Foundation PDF filename identifies 1 July 2025; copyright 2024–2025. The current GitHub transcription's filename references 2026 and omits source material. Precise authorship and transcription chronology remain to be reconciled; the existing link is preserved. |
+| A01 | [Behavioural Loop Mapping](./01-behavioural-loop-mapping.md) | **MAEYA ORIGINAL.** Foundation PDF filename identifies 1 July 2025; copyright 2024–2025. The earlier GitHub transcription filename referenced 2026 and omitted source material. The reading-order filename no longer asserts a date. Precise authorship and transcription chronology remain to be reconciled; the historical revision is preserved in Git. |
 | A02 | *Maeya — Technical Architecture Whitepaper* | **MAEYA ORIGINAL — DOCUMENTED.** December 2025 source document describes Pattern Engine, Loop Engine, Mirror Engine, Symbolic OS and Translation Engine; a described capability is not independently verified software. |
-| A03 | *The Ethics of Constraint* | **MAEYA ORIGINAL — DOCUMENTED.** 2025 copyright notice; continuity ethics, traceability, dependency and system behaviour. |
-| A04 | *Maeya — The Connective Principle* | **MAEYA ORIGINAL — DOCUMENTED.** 27 June 2026; connection and continuity across individual, community, institutional and societal scales. |
-| A05 | *Maeya as Continuity Layer* | **MAEYA ORIGINAL — RESEARCH RECORD IDENTIFIED.** Exact version and source chronology pending. |
+| A03 | [The Ethics of Constraint](./04-the-ethics-of-constraint.md) | **MAEYA ORIGINAL — DOCUMENTED.** 2025 copyright notice; continuity ethics, traceability, dependency and system behaviour. |
+| A04 | [Maeya — The Connective Principle](./02-the-connective-principle.md) | **MAEYA ORIGINAL — DOCUMENTED.** 27 June 2026; connection and continuity across individual, community, institutional and societal scales. |
+| A05 | [Maeya as a Continuity Layer](./03-maeya-as-continuity-layer.md) | **MAEYA ORIGINAL — DOCUMENTED.** Source dated 10 July 2026, credited to Myoshka / Safi; the paper connects lived experience, evidence, recurrence and root-cause repair. |
 | A06 | Extended cognition comparative research | **MAEYA ORIGINAL — RESEARCH RECORD IDENTIFIED.** Later comparison with Clark and related research. Full Spark bibliography, evidence ledger and source-level findings pending inspection. |
 | A07 | [Longitudinal archive analysis and DataViz](../dataviz/README.md) | **MAEYA ORIGINAL — DOCUMENTED.** Historical analytical pass and design research; not the current archive baseline. |
 | A08 | Agentic Architecture | **MAEYA ORIGINAL — DEVELOPMENT RECORD.** Execution, authority, persistent state, verification and bounded continuation. Implementation and repeatability must be verified separately. |
@@ -232,8 +234,9 @@ Extend the existing ID series rather than create a competing bibliography. For e
 4. Establish historical model/version attribution from actual interaction records and current technical deployment through configuration readback and runtime evidence.
 5. Verify remaining bibliography links and read full texts where detailed research claims are to be made. Some links are bibliographic records or preprints rather than openly available full texts.
 
-**Publication note:** This is a proposed companion register. It does not alter the foundation paper, its copyright or its Creative Commons BY-ND 4.0 notice. Inclusion of a third-party reference does not relicense that work or imply affiliation or endorsement.
+**Publication note:** This companion register does not change the foundation paper's existing licence terms. Inclusion of a third-party reference does not relicense that work or imply affiliation or endorsement. See [Attribution and reuse](../README.md#attribution-and-reuse).
+
 
 ---
 
-[Return to Behavioural Loop Mapping](./maeya-behavavioural-mapping-01-jul2026.md)
+[Foundations reading order](../README.md#foundations--reading-order) · [Previous](04-the-ethics-of-constraint.md)
