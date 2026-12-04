@@ -6,7 +6,7 @@
 
 I began using AI to map recurring patterns in my life, reconstruct timelines and organise evidence. This developed into [Behavioural Loop Mapping](01-foundations/01-behavioural-loop-mapping.md).
 
-Despite spending much of my adult life in therapy, autism and CPTSD remained undiagnosed until I was 47. The process helped me recognise masking and [autistic burnout](https://www.autismcrc.com.au/knowledge-centre/reports/autistic-burnout), and assemble evidence for formal clinical assessments alongside my earlier ADHD diagnosis.
+The process helped me recognise masking and [autistic burnout](https://www.autismcrc.com.au/knowledge-centre/reports/autistic-burnout) and assemble evidence for clinical assessments that led to diagnoses of autism and CPTSD at 47, alongside my earlier ADHD diagnosis. I had spent much of my adult life in therapy.
 
 The relationship between masking, cumulative demands, burnout and loss of functional capacity remains a focus of the research.
 
