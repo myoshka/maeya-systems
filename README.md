@@ -12,7 +12,11 @@ The process helped me recognise masking and [autistic burnout](https://www.autis
 
 The system developed through use across health, legal and administrative work, creative practice and civic projects. Its requirements emerged from the consequences of failure: persistent context, source-linked evidence, recoverable workflows, clear task state and reduced repetition.
 
-The local technical build explores how these functions can be made more reliable, accessible and private, with greater control over our own data. Human judgement remains central.
+## Local build and personal data
+
+The local build puts the individual at the centre, with greater control over their own data and how it is accessed and used.
+
+The [connective principle](01-foundations/02-the-connective-principle.md) is to map relationships, reconnect fragmented information and restore continuity. By tracing problems back to their causes, the aim is to identify where intervention can prevent recurrence rather than repeatedly manage its consequences. Human judgement remains central.
 
 ## Human–AI collaboration
 
