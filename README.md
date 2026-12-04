@@ -30,6 +30,76 @@ The papers acknowledge human–AI co-writing and development where appropriate. 
 
 This is about connecting minds, sharing information, learning and helping each other. Authorship records provenance; it is not a claim to ownership of the underlying principle.
 
+## Repository structure
+
+### Public research and documentation
+
+[Foundations](01-foundations/) · [DataViz](dataviz/) · [Assets](assets/)
+
+```text
+maeya-systems/
+├── README.md
+├── 01-foundations/
+│   ├── 01-behavioural-loop-mapping.md
+│   ├── 02-the-connective-principle.md
+│   ├── 03-maeya-as-continuity-layer.md
+│   ├── 04-the-ethics-of-constraint.md
+│   └── 05-research-references.md
+├── dataviz/
+│   ├── README.md
+│   ├── maeya-dataviz-concept-library.md
+│   ├── maeya-dataviz-concept-library.html
+│   └── maeya_openai_temporal_dataviz.html
+└── assets/
+    ├── maeya-behavioural-loop-spiral.png
+    └── maeya-github.jpg
+```
+
+**Proposed research development:** A separate `02-research/` directory for substantive comparative work, beginning with the comparison with Andy Clark's *Extending Minds with Generative AI*. This is planned, not yet published. The reference register remains the central bibliography.
+
+### Technical system — private repository
+
+`maeya-system` (singular) contains the reusable, versioned technical layer. The structure below identifies the principal engineering components already present in that separate repository, not folders in the public repository.
+
+```text
+maeya-system/
+├── Agents/                — agent definitions and profiles
+├── Artefacts/             — generated outputs
+├── Operations/            — operational workflows
+├── Shared/                — shared configuration and resources
+├── Wiki/                  — documentation
+├── document-system/       — document production tools
+├── documentation/         — technical documentation
+├── openai-archive-tools/  — archive analysis
+├── patches/               — patches and migrations
+├── schemas/               — data schemas
+├── scripts/               — executable scripts
+├── skills/                — reusable agent capabilities
+├── tests/                 — verification and regression tests
+├── tools/                 — technical tooling
+├── AGENTS.md              — machine/project instruction contract
+├── SCHEMA.md              — repository schema
+└── RUNTIME_BOUNDARY.md     — technical/private boundary
+```
+
+This is a repository-level inventory, not evidence that every component is operational.
+
+### Source, artefact and system boundaries
+
+The live continuity store and canonical evidence remain separate from the versioned technical system.
+
+```text
+Sources   = original records and evidence
+Artefacts = outputs derived from sources
+System    = reusable technical infrastructure
+```
+
+### For engineers
+
+The technical repository's `AGENTS.md`, `SCHEMA.md` and `RUNTIME_BOUNDARY.md` define the instruction contract, schema and runtime boundary. The `skills/` and `tests/` directories contain reusable capabilities and verification material.
+
+Technical changes should identify the exact problem, preserve source boundaries, use small reversible patches, add or update relevant tests, and report what has actually been verified. Access to the private repository is separate from public research contributions.
+
 ## Foundations — reading order
 
 1. [Behavioural Loop Mapping](01-foundations/01-behavioural-loop-mapping.md) — original five-phase reflective model.
