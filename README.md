@@ -26,7 +26,7 @@ Part of the research is reverse-engineering the collaboration: what came from me
 
 The papers acknowledge human–AI co-writing and development where appropriate. Original versions remain available alongside editorial revisions so the process itself can be examined. The [research references](01-foundations/05-research-references.md) trace connections to the people, ideas and technologies involved.
 
-This is about connecting minds, sharing information, learning and helping each other. Authorship records provenance; it is not a claim to ownership of the underlying principle.
+I started this work because I couldn't afford therapy or access legal support. It changed how I understood myself and helped me prepare evidence and navigate systems. The aim is to connect knowledge about trauma and neurodiversity with the support people need, not replace that support.
 
 ## Repository structure
 
