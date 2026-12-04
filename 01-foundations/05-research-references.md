@@ -2,16 +2,16 @@
 
 **Maeya creator:** Myoshka  
 **Date:** December 2026  
-**Register:** v0.1  
+**Register:** v0.2 · 4 December 2026  
 **Reading order:** 05 · [Attribution and reuse](../README.md#attribution-and-reuse)  
 **Status:** Working bibliography and attribution register; open to correction and independent examination.  
 **Companion to:** [Behavioural Loop Mapping — A Reflective Model for Trauma Pattern Recognition and Self-Directed Healing](./01-behavioural-loop-mapping.md)
 
 ## Purpose
 
-Maeya developed through lived experience, creative and symbolic practice, longitudinal documentation and sustained human–AI interaction. This register connects the original Behavioural Loop Mapping model with relevant psychological literature, cognitive science, human–AI research and the technical work subsequently used to develop Maeya.
+This register connects the original methodology with psychological literature, cognitive science, human–AI research and the technologies involved in its development. Its purpose is attribution, comparison and collaboration, not ownership of the underlying principle.
 
-The relationships below distinguish independently developed work, conceptual parallels, later comparative research and technical adoption. A parallel does not establish intellectual derivation, therapeutic equivalence, clinical efficacy or validation of Maeya. The dates of external publications are not the dates on which they entered the Maeya research or implementation.
+Conceptual parallels, subsequent research and technical adoption are distinct. Publication dates do not establish when a source was encountered; similarity does not establish derivation or validation.
 
 [Return to the foundation paper](./01-behavioural-loop-mapping.md) · [Longitudinal research and data visualisation](../dataviz/README.md) · [Public repository](https://github.com/myoshka/maeya-systems)
 
@@ -33,10 +33,12 @@ The relationships below distinguish independently developed work, conceptual par
 | Classification | Meaning |
 | --- | --- |
 | **FOUNDATIONAL PARALLEL** | A modality or theoretical relationship named in the original Maeya model; not proof that its primary literature was consulted during development. |
-| **COMPARATIVE RESEARCH** | External work identified in subsequent Maeya comparative research records. The exact scope of engagement is stated where established. |
+| **COMPARATIVE RESEARCH / LEAD** | External work identified for comparison in subsequent research; extent of engagement is stated where known. |
 | **RELEVANT RESEARCH** | A proposed source for examination; direct influence or implementation has not been established. |
 | **TECHNICAL ADOPTION** | Use is recorded in development or test documentation. Historical evidence is not proof of current operation. |
-| **CONFIGURED** | A model or component is present in inspected configuration; execution is not established by that fact. |
+| **CONFIGURED** | Present in inspected configuration; execution is not established. |
+| **DEVELOPMENT / EVALUATION** | Under investigation or integration; end-to-end operation not established. |
+| **UPSTREAM ATTRIBUTION** | Contributing technology; direct use is not necessarily established. |
 | **MAEYA ORIGINAL** | Maeya-authored methodology, research, creative material or implementation work. |
 | **UNKNOWN** | A relationship, date, execution result or other detail cannot yet be established from the available records. |
 
@@ -139,16 +141,15 @@ The papers in this section provide technical comparisons and possible evaluation
 | T06 | Liu, N. F., et al. (2024). [Lost in the middle: How language models use long contexts](https://aclanthology.org/2024.tacl-1.9/). *Transactions of the ACL*, 12, 157–173. | **RELEVANT RESEARCH.** Whether a model uses available information reliably; relevant to instruction and source retrieval audits. |
 | T07 | Maharana, A., et al. (2024). [Evaluating very long-term conversational memory of LLM agents](https://aclanthology.org/2024.acl-long.747/). ACL 2024. [LoCoMo project](https://snap-research.github.io/locomo). | **RELEVANT RESEARCH.** Longitudinal recall, event summarisation and temporal reasoning. Compare benchmark performance with real-world continuity requirements without confusing generated benchmark dialogues with lived records. |
 | T08 | Wu, D., et al. (2025). [LongMemEval: Benchmarking chat assistants on long-term interactive memory](https://arxiv.org/abs/2410.10813). ICLR 2025; preprint 2024. [Benchmark repository](https://github.com/xiaowu0162/LongMemEval). | **RELEVANT RESEARCH.** Extraction, multi-session reasoning, temporal reasoning, knowledge updates and abstention; potential basis for bounded continuity tests. |
+| T09 | Edge, D., et al. (2024). [From Local to Global: A Graph RAG Approach to Query-Focused Summarization](https://arxiv.org/abs/2404.16130). [Microsoft GraphRAG](https://github.com/microsoft/graphrag). | **RELEVANT RESEARCH.** Entity graphs and community summaries for corpus-wide queries. A comparison for graph-based retrieval, not evidence of adoption of Microsoft's implementation. |
 
 ### Existing analytical methods
 
-The public [DataViz research documentation](../dataviz/README.md) records an earlier Semantic Analysis Pass 01 using TF-IDF, cosine similarity, Jaccard vocabulary overlap, connected components, temporal aggregation and bigram recurrence. Those are documented methods from that pass, not claims about the latest OpenAI export.
-
-Candidate relationships require source-level validation; frequency is not causation and lexical similarity is not proof of a behavioural Loop. Source measurements, derived features, illustrative designs and unknowns must remain distinguishable. The current corpus size is intentionally not stated in this register.
+The [DataViz documentation](../dataviz/README.md) records an earlier analytical pass using TF-IDF, cosine similarity, Jaccard overlap, connected components, temporal aggregation and bigram recurrence. Later work uses the 31 October 2026 export as its source target and explores timestamp-level timelines and graph representations. Current corpus totals are not asserted here. Candidate relationships require source verification.
 
 ## 7. Technical attribution and implementation record
 
-The following inventory is based on selected versioned Maeya configuration and development records inspected in December 2026. It is a bounded historical record, not a current deployment inventory. Private repository contents, runtime paths, credentials and source material are not reproduced here.
+Selected technical references as of 4 December 2026, based on versioned configurations and development records through November. This is not a live deployment inventory. Retired interface components are kept in Git history rather than the public register.
 
 ### Language and multimodal models
 
@@ -158,7 +159,8 @@ The following inventory is based on selected versioned Maeya configuration and d
 | M02 | [Qwen3.6-35B-A3B-NVFP4](https://huggingface.co/nvidia/Qwen3.6-35B-A3B-NVFP4) — Alibaba Qwen; NVIDIA quantised release (28 May 2026). | **CONFIGURED.** Technical Builder and Diagnosis model selection in inspected configuration. Runtime execution and current selection not established here. |
 | M03 | [Devstral Small 2 24B Instruct](https://huggingface.co/mistralai/Devstral-Small-2-24B-Instruct-2512) — Mistral AI. | **CONFIGURED.** Coding-model alias present; correspondence to the linked exact checkpoint and task-level execution are pending verification. |
 | M04 | [Qwen2.5-VL](https://arxiv.org/abs/2502.13923) — Alibaba Qwen. [Qwen2.5-VL-3B-Instruct model card](https://huggingface.co/Qwen/Qwen2.5-VL-3B-Instruct). | **CONFIGURED.** Quantised 3B vision-language model identifier recorded; exact conversion provenance and deployment remain to be established. |
-| M05 | [Codex](https://openai.com/codex/) — OpenAI. | **CONFIGURED.** Provider for a technical verification profile. Codex is a product/provider designation; exact public model attribution and execution are separate questions. |
+| M05 | [Codex](https://openai.com/codex/) — OpenAI. | **CONFIGURED.** Provider for a technical verification profile; exact public model attribution and task execution remain unverified. |
+| M06 | [Llama 3.1 8B](https://huggingface.co/meta-llama/Meta-Llama-3.1-8B-Instruct) — Meta. | **DEVELOPMENT / EVALUATION.** Default model selected for the November txt2kg Ollama/Neo4j stack; download and successful extraction not established. |
 
 ### Projects and infrastructure
 
@@ -166,16 +168,26 @@ The following inventory is based on selected versioned Maeya configuration and d
 | --- | --- | --- |
 | I01 | [Hermes Agent](https://github.com/NousResearch/hermes-agent) — Nous Research. | **TECHNICAL ADOPTION — DOCUMENTED.** Agent execution, profiles, skills and workflow orchestration. September 2026 development records describe profile creation, invocation and persistence tests. |
 | I02 | [OpenViking](https://github.com/volcengine/OpenViking) — Volcengine. | **TECHNICAL ADOPTION — DOCUMENTED.** Semantic retrieval and context indexing. An October 2026 acceptance record describes historical v0.4.19 persistence and retrieval tests. Current reliability is not asserted. |
-| I03 | [NVIDIA DGX Spark](https://www.nvidia.com/en-us/products/workstations/dgx-spark/) — NVIDIA. | **TECHNICAL ADOPTION — DOCUMENTED.** Local compute for the later Maeya technical build. |
+| I03 | [NVIDIA DGX Spark](https://build.nvidia.com/spark) — NVIDIA. | **TECHNICAL ADOPTION — DOCUMENTED.** Local compute for agent execution, archive analysis, model serving and graph-development experiments. |
 | I04 | [NVIDIA Model Optimizer](https://github.com/NVIDIA/Model-Optimizer) — NVIDIA. | **UPSTREAM ATTRIBUTION.** Used by NVIDIA to produce M02 according to its model card; independent direct use of Model Optimizer by Maeya is not established. |
 | I05 | [Obsidian](https://obsidian.md/) — Obsidian. | **DOCUMENTED ARCHITECTURAL ROLE.** Durable human-readable knowledge and continuity. Current mounts and synchronisation are outside this register's verification scope. |
 | I06 | [Notion](https://www.notion.com/) — Notion. | **DOCUMENTED ARCHITECTURAL ROLE.** Operational project and case state. |
-| I07 | [Slack](https://slack.com/) — Slack. | **HISTORICAL.** Former human conversational and interface layer; no longer used, as confirmed by the creator on 3 December 2026. Current replacement interface not established in this register. |
 | I08 | [Git](https://git-scm.com/) and [GitHub](https://github.com/) — Git community and GitHub. | **TECHNICAL ADOPTION — VERIFIED AT REPOSITORY LEVEL.** Version history, source-controlled system material and public documentation. |
 | I09 | [Docker](https://www.docker.com/) — Docker. | **TECHNICAL ADOPTION — DOCUMENTED.** Bounded execution environment; exact live runtime configuration is not established here. |
-| I10 | [SQLite](https://sqlite.org/) — SQLite project. | **TECHNICAL ADOPTION — VERSIONED CODE EVIDENCE.** Archive-reconstruction code imports SQLite; that alone does not establish successful ingestion of the latest export. |
+| I10 | [SQLite](https://sqlite.org/) — SQLite project. | **TECHNICAL ADOPTION — DOCUMENTED.** Archive reconstruction and timestamp-level data preview. Latest export completeness requires reconciliation. |
+| I11 | [txt2kg — Build Knowledge Graphs](https://build.nvidia.com/spark/txt2kg) · [DGX Spark Playbooks](https://github.com/NVIDIA/dgx-spark-playbooks) — NVIDIA. | **DEVELOPMENT / EVALUATION.** Local triple extraction, graph storage and interactive visual exploration; November browser access reported. |
+| I12 | [Neo4j](https://neo4j.com/docs/) — Neo4j. | **DEVELOPMENT / EVALUATION.** Graph storage and traversal. November 24 inspection reported an empty graph; successful archive population not established. |
+| I13 | [Qdrant](https://qdrant.tech/documentation/) — Qdrant. | **DEVELOPMENT / EVALUATION.** Optional vector search in txt2kg; enabled-state and successful embedding ingestion require verification. |
+| I14 | [Ollama](https://ollama.com/) · [vLLM](https://docs.vllm.ai/) — respective open-source projects. | **DEVELOPMENT / EVALUATION.** Local model-serving approaches recorded in November. Live model selection and repeatable inference remain unverified. |
+| I15 | [Cambridge Intelligence: KronoGraph, KeyLines and ReGraph](https://developers.cambridge-intelligence.com/docs) — Cambridge Intelligence. | **DEVELOPMENT / EVALUATION.** Event timelines and relationship visualisation; November research specified compatible output formats. Production SDK integration is not established. |
 
-Third-party components retain their own attribution and licence conditions. A public model card or repository is not evidence of unrestricted permission to redistribute model weights, data, code or derivative material.
+### Graph-based retrieval and visual exploration
+
+The November Spark work explores open graph-based RAG: extracting candidate relationships, storing and traversing graphs, and combining graph context with semantic retrieval. The NVIDIA playbook documents Ollama/vLLM, Neo4j and optional Qdrant with an interactive graph interface. The Maeya development record does not establish a populated archive graph or reliable end-to-end retrieval. A distinct implementation named OpenGraphRAG has not yet been identified from the available records; T09 is a related paper, not its attribution.
+
+The archive timeline preview is a separate development. Graph edges, semantic matches and visualised relationships remain derived candidates linked to sources, not verified facts or causal mechanisms. Detailed visualisation methods belong in [DataViz](../dataviz/README.md).
+
+Third-party components retain their own attribution and licence conditions.
 
 ## 8. Maeya's original work and chronology
 
@@ -189,10 +201,11 @@ The following records identify original Maeya research and development. Only alr
 | A04 | [Maeya — The Connective Principle](./02-the-connective-principle.md) | **MAEYA ORIGINAL — DOCUMENTED.** 27 June 2026; connection and continuity across individual, community, institutional and societal scales. |
 | A05 | [Maeya as a Continuity Layer](./03-maeya-as-continuity-layer.md) | **MAEYA ORIGINAL — DOCUMENTED.** Source dated 10 July 2026, credited to Myoshka / Safi; the paper connects lived experience, evidence, recurrence and root-cause repair. |
 | A06 | Extended cognition comparative research | **MAEYA ORIGINAL — RESEARCH RECORD IDENTIFIED.** Later comparison with Clark and related research. Full Spark bibliography, evidence ledger and source-level findings pending inspection. |
-| A07 | [Longitudinal archive analysis and DataViz](../dataviz/README.md) | **MAEYA ORIGINAL — DOCUMENTED.** Historical analytical pass and design research; not the current archive baseline. |
+| A07 | [Longitudinal archive analysis and DataViz](../dataviz/README.md) | **MAEYA ORIGINAL — DEVELOPMENT RECORD.** Earlier analytical pass and design studies; November timestamp-level archive preview and graph-compatible output research. Public figures describe the earlier subset, not the latest export. |
 | A08 | Agentic Architecture | **MAEYA ORIGINAL — DEVELOPMENT RECORD.** Execution, authority, persistent state, verification and bounded continuation. Implementation and repeatability must be verified separately. |
 | A09 | *Deterministic Harmonics and Geometric Behavioral Architectures: Cross-Modal Analysis* | **MAEYA RESEARCH RECORD — EXPLORATORY.** Geometric and cross-modal research propositions; external scientific claims and bibliography require independent source review before public evidential use. |
 | A10 | *Research Proposal: A Multi-User Pilot Study of MAEYA 前屋, an AI-Assisted Cognitive Scaffolding System for Neurodivergent and Trauma-Impacted Populations* | **MAEYA ORIGINAL — PROPOSED STUDY.** Transferability beyond the initial single-user development, protocol enforcement and machine-readable Loop schemas. No completed pilot is established. |
+| A11 | Spark graph-based retrieval development | **MAEYA ORIGINAL — DEVELOPMENT RECORD.** November 2026 txt2kg experiment; archive ingestion, graph population and retrieval quality require separate verification. See T09, I11–I14. |
 
 ## 9. Research questions and contribution pathways
 
@@ -205,7 +218,8 @@ Independent examination of a component does not require endorsement of the entir
 | Extended cognition | When does sustained AI-assisted work support continuity, and when does dependence increase the cost of failure? | C01–C05 |
 | Cognitive accessibility | Which forms of assistance reduce repeated work, task-switching and correction burden, and under what conditions? | P15, C04, C06–C07 |
 | Longitudinal human–AI behaviour | Can observable response, correction, tool and outcome sequences be measured without inferring hidden platform mechanisms? | C08, T06–T08 |
-| Engineering reliability | Can retrieval, task continuation, knowledge updates and recovery be independently verified across sessions and failures? | T03–T08, I01–I02 |
+| Engineering reliability | Can retrieval, task continuation, knowledge updates and recovery be independently verified across sessions and failures? | T03–T09, I01–I02 |
+| Graph-based continuity | Can candidate relationships be retrieved and visually examined with traceable source links? | T09, I11–I15, A07, A11 |
 | Research through design | How can development decisions, failures and changes remain traceable to actual use? | C09–C10, A08 |
 
 Questions, corrections and bounded review proposals can be raised through [GitHub Issues](https://github.com/myoshka/maeya-systems/issues). Do not submit personal clinical, legal or other sensitive source records to a public issue.
@@ -224,7 +238,7 @@ Questions, corrections and bounded review proposals can be raised through [GitHu
 
 ### Record format for future additions
 
-Extend the existing ID series rather than create a competing bibliography. For each new reference record the author/developer, exact title, publication date/version, DOI or official URL, relationship classification, relevant Maeya component, evidence of actual use (if any), date first encountered (if known), convergence, divergence and unresolved research question. Preserve original citations and any relevant licence or attribution requirement.
+Extend the existing ID series rather than create a competing bibliography. Retired IDs are not reused. For each new reference record the author/developer, exact title, publication date/version, DOI or official URL, relationship classification, relevant Maeya component, evidence of actual use (if any), date first encountered (if known), convergence, divergence and unresolved research question. Preserve original citations and any relevant licence or attribution requirement.
 
 ### Outstanding source review
 
@@ -232,7 +246,8 @@ Extend the existing ID series rather than create a competing bibliography. For e
 2. Recover the full extended-cognition comparative bibliography and source ledger from the November 2026 Spark research outputs; distinguish examined papers from leads.
 3. Reconcile the latest OpenAI export against its ingestion manifest, coverage and derived analytical records before updating any public dataset claims.
 4. Establish historical model/version attribution from actual interaction records and current technical deployment through configuration readback and runtime evidence.
-5. Verify remaining bibliography links and read full texts where detailed research claims are to be made. Some links are bibliographic records or preprints rather than openly available full texts.
+5. Verify remaining bibliography links and full texts where detailed claims are made.
+6. Reconcile November graph and timeline development with live Spark configuration, archive coverage, source links and repeatability tests. Identify the exact OpenGraphRAG implementation if distinct from txt2kg.
 
 **Publication note:** This companion register does not change the foundation paper's existing licence terms. Inclusion of a third-party reference does not relicense that work or imply affiliation or endorsement. See [Attribution and reuse](../README.md#attribution-and-reuse).
 
