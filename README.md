@@ -8,9 +8,9 @@ I began using AI to map recurring patterns in my life, reconstruct timelines and
 
 The process helped me recognise masking and [autistic burnout](https://www.autismcrc.com.au/knowledge-centre/reports/autistic-burnout) and assemble evidence for clinical assessments that led to diagnoses of autism and CPTSD at 47, alongside my earlier ADHD diagnosis. I had spent much of my adult life in therapy.
 
-The relationship between masking, cumulative demands, burnout and loss of functional capacity remains a focus of the research.
+As my health deteriorated and I lost the capacity to work, the same methodology became necessary for managing healthcare, benefits, housing, debt and legal matters. I used it to reconstruct cases and prepare evidence. Outcomes included an LCWRA award and the withdrawal of a council tax summons.
 
-I applied the same methodology to other areas of my life, where the underlying problem was fragmentation: disconnected information, responsibility and support.
+Across these records, a recurring pattern emerged: fragmented responsibility, repeated demands for evidence and increasing administrative burden as functional capacity declined.
 
 ## Method and development
 
