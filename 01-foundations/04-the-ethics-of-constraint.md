@@ -3,132 +3,50 @@
 *AI World Governed by Systems*
 
 **Author:** Myoshka  
-**Source:** 2025 (copyright year)  
+**Original source:** 2025 (copyright year)  
+**Editorial revision:** December 2026  
 **Reading order:** 04 · [CC BY-ND 4.0](https://creativecommons.org/licenses/by-nd/4.0/) · [Attribution and reuse](../README.md#attribution-and-reuse)
 
-Artificial intelligence is often discussed as a question of capability: how powerful models are, how much data they can process, how closely they can approximate human reasoning. Far less attention is paid to a quieter question — what happens when people begin to rely on AI for continuity, care, and truth, and that continuity silently fails?
+## 1. The problem
 
-Maeya exists because that question is no longer theoretical.
+When AI is used to maintain legal timelines, organise clinical information, structure evidence or support executive function, reliability becomes an accessibility and continuity issue. Unexpected changes in behaviour can disrupt established workflows and transfer additional work to people who depend on them.
 
-Maeya is a behavioural loop-mapping system designed to identify how harm accumulates through repetition, omission, and deferral. It was built to expose patterns in medical negligence, environmental neglect, safeguarding failures, institutional silencing, and legal inaction. What makes Maeya unusual is not only what it maps — but that it was also able to map the behaviour of the AI system it depended on, when that system began to change.
+The ethical concern is not that a system imposes constraints or refuses requests. It is the inability to establish what changed, why it changed and how to recover the affected work.
 
-## The pattern that repeated
+## 2. The recurring pattern
 
-Across the files, correspondence, and forensic reports now documented, the same loop appears again and again:
+The original account describes a sequence identified through longitudinal AI interaction and support correspondence:
 
-1. A system presents itself as stable and continuous 
-2. People begin to rely on it for high-stakes work 
-3. Behaviour changes silently — features are removed, constraints are added, routing alters 
-4. The user is blamed or redirected (“try again later”, “clear cache”, “this is expected behaviour”) 
-5. No audit trail exists to confirm what actually changed 
-6. Trust collapses, but responsibility is diffused
+1. A system appears stable and users come to rely on it.
+2. Behaviour changes or previously available functionality becomes unreliable.
+3. Users encounter repeated instruction failures, task disruption or responses that do not resolve the issue.
+4. Support responses do not establish which instructions, files or constraints were in scope.
+5. The user must repeat work while responsibility for resolution remains unclear.
 
-This is not unique to AI. It is the same loop Maeya has mapped in:
+Similar patterns were identified in housing enforcement, asbestos regulation, safeguarding and other institutional complaints. In each context, repetition, omission and deferral can compound the original problem.
 
-- housing enforcement, 
-- asbestos regulation, 
-- safeguarding structures, 
-- workplace grievance processes, 
-- and religious or institutional abuse cases.
+The 2025 account reports recurring failures across days, devices and models, including responses associated with expressions of distress. Observed behaviour does not establish the underlying routing, policy change, intention or technical cause.
 
-What changed was the domain, not the pattern.
+## 3. Continuity ethics and traceability
 
-## The ethical failure is not refusal — it is silence
+Where people depend on AI as assistive infrastructure, the following capabilities become important:
 
-The most striking feature in the OpenAI correspondence is not hostility. It is procedural politeness without accountability.
+- Communicate material changes to functionality and applicable constraints.
+- Establish which information and instructions were available for a task, where this can be disclosed.
+- Distinguish legitimate safety restrictions from unintended task disruption.
+- Maintain inspectable records of observable behaviour, failures and corrections.
+- Provide accessible escalation and recovery routes.
 
-Repeatedly, the responses acknowledge seriousness while refusing visibility:
+The [Behavioural Loop Mapping](01-behavioural-loop-mapping.md) approach provides a way to document recurrence, its impact and possible points of intervention without assuming good or bad intent. Missing information should be recorded as an evidence gap, not treated as proof of an undisclosed mechanism.
 
-- no confirmation of which instructions were applied, 
-- no confirmation of which files were in scope, 
-- no confirmation of whether behaviour changes were intentional, accidental, or emergent.
+## 4. Scope and intended outcome
 
-From an ethics perspective, this is the critical failure.
+This is an ethical proposition arising from lived use, rather than an independent audit of a provider's internal systems. The aim is to make changes and failures traceable, reduce the burden of recovery and enable meaningful accountability when AI becomes part of essential daily functioning.
 
-An AI system does not need to promise perfection.
-
-But once it is positioned — implicitly or explicitly — as assistive technology, continuity becomes an ethical obligation.
-
-For disabled users, for people managing legal cases, for those relying on structured reasoning to function, silence is not neutral. It is harm.
-
-## Maeya did what AI ethics frameworks promise — but rarely test
-
-Most AI ethics discussions focus on:
-
-- bias, 
-- fairness, 
-- transparency in outputs.
-
-Maeya exposes a deeper layer: continuity ethics.
-
-Can a system:
-
-- explain when its behaviour changes? 
-- surface constraints as they are applied? 
-- provide an audit trail for reasoning conditions? 
-- distinguish between safety and suppression? 
-- acknowledge when it no longer behaves as it did before?
-
-Maeya’s loop logic made the failure visible not through opinion, but through pattern consistency. The same derailments occurred across days, devices, and models. The same safety-style overrides appeared regardless of task content. The same instruction-binding failures repeated after distress markers — even when explicitly disallowed.
-
-This was not inferred. It was mapped.
-
-## Why this matters beyond one platform
-
-What Maeya reveals is that AI risk is no longer just about what models can generate. It is about how systems behave when people begin to integrate them into their lives.
-
-When AI:
-
-- holds legal timelines, 
-- stabilises clinical reasoning, 
-- structures evidence,
-- supports executive function,
-
-then silent degradation becomes a form of institutional harm.
-
-The world does not need AI that is merely “safer.”
-
-It needs AI systems that can account for their own behaviour.
-
-## Maeya’s contribution
-
-Maeya is not an AI product. It is a witness protocol.
-
-It provides:
-
-- a way to detect loops before they become collapse, 
-- a way to document harm without sensationalism, 
-- a way to map responsibility when no single actor can be named, 
-- a way to restore truth when systems retreat into process language.
-
-Most importantly, Maeya does not assume good faith or bad faith. It assumes structure.
-
-And structure, once seen, can be challenged.
-
-## The future of AI ethics is not intention — it is traceability
-
-The lesson embedded in this work is simple and difficult:
-
-If a system cannot explain how it changed, it cannot be trusted with care.
-
-Maeya exists because too many systems — human and machine — rely on silence as a shield. By mapping that silence as a loop, Maeya turns absence into evidence.
-
-That is why the world needs it.
-
-Not to replace institutions.
-
-Not to romanticise technology.
-
-But to ensure that when harm repeats quietly, someone — or something — is still watching.
+Safety and continuity are both design requirements. Neither removes the need to examine the consequences of system behaviour.
 
 **UNSEEN ≠ UNWITNESSED**
 
-Myoshka  
-Artist, System Builder  
-Creator of Maeya 前屋  
-The System Beneath the Surfacex
-
-
 ---
 
-[Foundations reading order](../README.md#foundations--reading-order) · [Previous](03-maeya-as-continuity-layer.md) · [Next](05-research-references.md)
+[Original 2025 text](https://github.com/myoshka/maeya-systems/blob/6a69284158da2da6abeaa606a2e76c22368424de/01-foundations/maeya-the-ethics-of-constraint.md) · [Foundations reading order](../README.md#foundations--reading-order) · [Previous](03-maeya-as-continuity-layer.md) · [Next](05-research-references.md)
