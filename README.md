@@ -135,9 +135,11 @@ This repository contains public research and documentation. Reusable technical i
 
 ## Contributions
 
-Independent research, corrections, references and collaboration are welcome through [GitHub Issues](https://github.com/myoshka/maeya-systems/issues). Please preserve source attribution and distinguish evidence from interpretation. Do not post private source material.
+I want this work to remain freely available, without a paywall, and for others to develop and improve it. That means acknowledging the people whose work made it possible and sharing what we learn in return.
 
-The aim is to understand what works, where it fails and what can be shared or improved.
+I want AI we can inspect and trust, with our data under our control and used for our benefit. Systems should work for people, not extract value from them.
+
+Independent research, corrections, references and collaboration are welcome through [GitHub Issues](https://github.com/myoshka/maeya-systems/issues). Please preserve source attribution and distinguish evidence from interpretation. Do not post private source material.
 
 ## Attribution and reuse
 
