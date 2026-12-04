@@ -6,15 +6,9 @@
 
 I began using AI to map recurring patterns in my life, reconstruct timelines and organise evidence. This developed into [Behavioural Loop Mapping](01-foundations/01-behavioural-loop-mapping.md).
 
-The process helped me recognise masking and [autistic burnout](https://www.autismcrc.com.au/knowledge-centre/reports/autistic-burnout) and assemble evidence for clinical assessments that led to diagnoses of autism and CPTSD at 47, alongside my earlier ADHD diagnosis. I had spent much of my adult life in therapy.
-
-As my health deteriorated and I lost the capacity to work, the same methodology became necessary for managing healthcare, benefits, housing, debt and legal matters. I used it to reconstruct cases and prepare evidence. Outcomes included an LCWRA award and the withdrawal of a council tax summons.
-
-Across these records, a recurring pattern emerged: fragmented responsibility, repeated demands for evidence and increasing administrative burden as functional capacity declined.
+The process helped me recognise masking and [autistic burnout](https://www.autismcrc.com.au/knowledge-centre/reports/autistic-burnout) and assemble clinical evidence for assessments and diagnoses of autism, ADHD and CPTSD at 47.
 
 ## Method and development
-
-I did not begin with an architecture and then apply it to my life. I built this because I needed it.
 
 The system developed through use across health, legal and administrative work, creative practice and civic projects. Its requirements emerged from the consequences of failure: persistent context, source-linked evidence, recoverable workflows, clear task state and reduced repetition.
 
